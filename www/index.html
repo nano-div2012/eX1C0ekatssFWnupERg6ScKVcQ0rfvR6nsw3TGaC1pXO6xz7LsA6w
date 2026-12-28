@@ -1,11 +1,94 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
-    <meta http-equiv="Refresh" content="0; url='https://example.com/'" />
-    <script>window.location.replace("https://example.com/");</script>
-</head>
-<body style="margin:0;padding:0;background-color:#ffffff;display:flex;justify-content:center;align-items:center;height:100vh;font-family:sans-serif;">
-    Redirecting...
-</body>
-</html>
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{background:#000;color:#fff;font-family:sans-serif;margin:0;padding:32px 22px;text-align:center}
+input,select,button{box-sizing:border-box;width:100%;padding:15px;margin:6px 0;border-radius:14px;border:1px solid #333;background:#111;color:#fff;font-size:16px}
+button{background:#fff;color:#000;font-weight:bold}.alt{background:#111;color:#fff}[hidden]{display:none}p{color:#999;word-break:break-all}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% center;z-index:-1;filter:brightness(.65)}img{width:130px}input,select,.alt{background:rgba(10,10,10,.65)!important}p{color:#ddd!important}h2{margin:8px 0 0}label{display:flex;align-items:center;gap:10px;margin:8px 0;padding:0 18px;border-radius:30px;border:1px solid #444;background:rgba(10,10,10,.65)}
+label input{border:0;background:none!important}button{border-radius:30px}.tab{display:flex;gap:6px;background:rgba(10,10,10,.65);border-radius:30px;padding:4px;margin:8px 0}
+.tab button{margin:0;padding:11px;background:none;color:#bbb;border:0}.tab .on{background:#fff;color:#000}small{display:block;text-align:left;color:#bbb;font-size:12px}
+.bar{display:flex;gap:6px;margin:4px 0}.bar i{flex:1;height:4px;background:#444}img{width:90px}h1{font-size:22px;margin:4px}img{width:48px;height:48px;padding:10px;border:1.5px solid #999;border-radius:18px;background:rgba(0,0,0,.7)}#splash{position:fixed;inset:0;z-index:9;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:pergi .5s 3s forwards}
+#splash img{width:72px;height:72px;animation:muncul .9s both,cahaya 1.4s .9s infinite alternate}
+#splash b{font-size:22px;margin-top:22px;animation:muncul .8s .7s both}#splash small{letter-spacing:5px;margin:22px 0 10px;text-align:center;animation:muncul .8s 1.1s both}
+#splash i{width:110px;height:2px;background:#fff;transform-origin:left;animation:isi 1.9s 1.1s both}
+@keyframes muncul{from{opacity:0;transform:scale(.6)}}@keyframes cahaya{to{box-shadow:0 0 34px #fff8}}@keyframes isi{from{transform:scaleX(0)}}@keyframes pergi{to{opacity:0;visibility:hidden}}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.top button,.mini{width:auto;margin:0;padding:8px 14px;font-size:13px}
+.card{text-align:left;background:rgba(10,10,10,.8);border:1px solid #444;border-radius:22px;padding:18px}#grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}#grid div,#besar,.ava{aspect-ratio:1;border-radius:50%;background:center/cover #222;border:2px solid #555}
+#grid .on{border:3px solid #3ddc84}#besar{width:160px;margin:24px auto 0;border-color:#fff}.ava{display:inline-block;width:40px;vertical-align:middle;margin-right:8px}#ok:disabled{opacity:.4}#sapa{position:fixed;inset:0;z-index:8;background:rgba(0,0,0,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;animation:masuk .6s both}
+#sapa[hidden]{display:none}#sfoto{width:170px;aspect-ratio:1;border-radius:50%;background:center/cover;border:2px solid #fff;box-shadow:0 0 0 14px #fff1,0 0 40px #fff5}
+#sikon{font-size:34px;margin-top:30px}#sapa h1{font-size:30px;word-break:break-all}#sapa small{position:absolute;bottom:40px;letter-spacing:5px;color:#666;left:0;right:0;text-align:center}@keyframes masuk{from{opacity:0}}body:has(#app:not([hidden])) img[alt=Logo]{display:none}#app{text-align:left;margin:-20px -8px 0}#app p{margin:12px 0}
+.top{display:flex;align-items:center;gap:10px;border:1px solid #2a2a2a;background:#0d0d0d;border-radius:40px;padding:8px;margin-bottom:12px}
+.top .ava{margin:0}.top span.nm{flex:1;line-height:1.3}.top small{display:block}.top button{width:40px;height:40px;padding:0;margin:0;border-radius:50%;background:#111;color:#fff;border:1px solid #333}
+.kartu{background:#0d0d0d;border:1px solid #2a2a2a;border-radius:24px;overflow:hidden}.spanduk{height:230px;background:url(banner.jpg) center/cover;clip-path:polygon(0 0,100% 0,100% 100%,30% 72%,0 72%)}
+.isi{padding:0 18px 18px;position:relative}#mini{width:84px;height:84px;border-radius:22px;border:1px solid #777;background:center/cover;margin-top:-62px}
+.isi h1{margin:16px 0 4px;font-size:24px}.jdl{letter-spacing:4px;font-size:11px;color:#777}#app label{background:#151515}#app select{border-radius:30px;background:#151515!important}
+.chip{display:flex;gap:6px;margin-top:16px}.chip span{flex:1;text-align:center;border:1px solid #333;border-radius:30px;padding:10px 2px;font-size:12px;color:#999}
+.kaki{text-align:center;border-top:1px solid #222;margin-top:20px;padding-top:16px;letter-spacing:2px;color:#666;font-size:11px}
+#app.terang .kartu,#app.terang .top{background:#f2f2f2;color:#111}#app.terang p,#app.terang .isi h1{color:#111!important}body:not(:has(#auth:not([hidden]))) .atas{display:none}.atas{aspect-ratio:717/297;margin:-32px -22px 0;background:url(atas.jpg) center/cover;-webkit-mask-image:linear-gradient(#000 70%,transparent)}body:has(#auth:not([hidden])) img[alt=Logo]{margin-top:-34px;position:relative}.atas{position:fixed!important;left:0;right:0;top:50%;transform:translateY(-50%);margin:0!important;aspect-ratio:auto!important;height:46vh;z-index:-1;opacity:.55;-webkit-mask-image:linear-gradient(transparent,#000 25%,#000 75%,transparent)!important}img[alt=Logo]{margin-top:0!important}body::before{content:"";position:fixed;left:0;right:0;top:0;height:60vh;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 70% 45% at 50% 12%,rgba(100,120,255,.65),transparent 70%),radial-gradient(ellipse 45% 30% at 15% 0,rgba(0,190,205,.45),transparent 70%),radial-gradient(ellipse 45% 30% at 85% 0,rgba(150,90,255,.4),transparent 70%),conic-gradient(from 150deg at 50% -8%,transparent,rgba(150,180,255,.22) 8deg,transparent 17deg,rgba(150,180,255,.16) 27deg,transparent 36deg,rgba(150,180,255,.22) 48deg,transparent 60deg);animation:sinar 3s ease-in-out infinite alternate}
+body::after{content:"";position:fixed;inset:0 0 40% 0;z-index:-1;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#8cf 1px,transparent 1.5px);background-size:97px 113px,61px 79px;background-position:10px 20px,40px 50px;opacity:.45;-webkit-mask-image:linear-gradient(#000,transparent)}
+img[alt=Logo]{box-shadow:0 0 30px rgba(110,140,255,.8)}@keyframes sinar{from{opacity:.65}to{opacity:1}}html{min-height:100%;background:#000}#msg::after{content:"";position:fixed;left:0;right:0;bottom:0;height:42vh;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 75% 55% at 50% 100%,rgba(100,120,255,.65),transparent 70%),radial-gradient(ellipse 45% 40% at 10% 100%,rgba(0,190,205,.45),transparent 70%),radial-gradient(ellipse 45% 40% at 90% 100%,rgba(150,90,255,.45),transparent 70%);animation:sinar 3s ease-in-out infinite alternate}
+#msg:empty{display:block}body{background:transparent}body:has(#app:not([hidden]))::before,body:has(#app:not([hidden]))::after,body:has(#app:not([hidden])) #msg::after{display:none}#app.terang .card{background:#fff;color:#111}#app.terang label,#app.terang select{background:#e4e4e4!important;color:#111}#app.terang label input{color:#111}</style>
+<div id="splash"><img src="logo.png" alt=""><b>SimpleLink by Van</b><small>MENGHUBUNGKAN</small><i></i></div><div class="atas"></div><img src="logo.png" alt="Logo">
+<div id="auth"><h2 id="judul"></h2><p id="sub"></p>
+<div class="tab"><button id="tm" onclick="mode(0)">Masuk</button><button id="td" onclick="mode(1)">Daftar</button></div>
+<label>👤<input id="user" placeholder="Username" autocapitalize="none"></label>
+<small class="d">3–20 karakter: huruf kecil, angka, titik, atau underscore.</small>
+<label>🔒<input id="pass" type="password" placeholder="Password" onfocus="if(reg&&!this.value)acak()" oninput="kuat()"><span onclick="lihat()">👁</span></label>
+<div class="d"><div class="bar"><i></i><i></i><i></i><i></i></div><small id="kt">Belum diisi</small>
+<div id="gen" class="tab" hidden><button onclick="Android.copy($('pass').value);this.textContent='Tersalin ✓'" id="cp">Salin</button><button onclick="acak()">Acak ulang</button></div>
+<label>🔒<input id="pass2" type="password" placeholder="Ulangi password"></label></div>
+<button id="aksiAuth" onclick="reg?daftar():masuk()"></button><p id="kaki"></p></div>
+<div id="sapa" hidden><div id="sfoto"></div><div id="sikon"></div><h2 id="swaktu"></h2><h1 id="snama"></h1><p>Sesuai waktu di daerahmu</p><small>SIMPLELINK BY VAN</small></div>
+<div id="pick" hidden><h2>Pilih Foto Profil</h2><p>10 foto, pilih favoritmu</p><div id="grid"></div><div><div id="besar"></div></div><p id="ket">Ketuk salah satu foto</p><button id="ok" onclick="simpan()" disabled>Lanjut</button></div>
+<div id="app" hidden>
+<div class="top"><span class="ava" id="ava" onclick="edit()"></span><span class="nm" onclick="edit()"><small>Halo,</small><b id="hai"></b></span>
+<button onclick="$('app').classList.toggle('terang')" aria-label="Tema"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></button><button onclick="delete localStorage['sesi'];location.reload()" aria-label="Keluar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H5v16h4M15 8l4 4-4 4M19 12H9"/></svg></button></div>
+<div class="kartu"><div class="spanduk"></div><div class="isi"><div id="mini"></div><h1>SimpleLink by Van</h1><div class="jdl">BUKA SHORTLINK SIMPEL</div>
+<div id="home"><p>Tempel <b>shortlink</b> · pilih <b>jalur</b> · dapat <b>tujuan akhir</b></p>
+<label><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14l4-4M11 7l2-2a4 4 0 0 1 6 6l-2 2M13 17l-2 2a4 4 0 0 1-6-6l2-2"/></svg><input id="link" placeholder="https://short.link/xxx" autocapitalize="none"><button class="mini" onclick="$('link').value=Android.paste()||$('link').value;$('link').focus()">Tempel</button></label>
+<select id="jalur"><option value="1">Otomatis (disarankan)</option><option value="0">Redirect saja</option></select>
+<button id="go" onclick="buka()">⚡ Buka Shortlink</button><p id="out"></p><button class="alt" id="manual" hidden onclick="Android.open($('asal').textContent)">Buka di browser</button>
+<div class="chip"><span>Shortlink</span><span>Pilih Jalur</span><span>Tujuan Akhir</span></div></div>
+<div id="res" class="card" hidden><button class="mini" onclick="$('res').hidden=true;$('home').hidden=false">‹ Kembali</button>
+<p id="stat">✓ TUJUAN DITEMUKAN</p><small>Alamat tujuan</small><p id="dest"></p>
+<div class="tab"><button class="on" id="salin" onclick="Android.copy(tujuan);this.textContent='Tersalin ✓'">Salin</button><button onclick="Android.open(tujuan)">Buka link</button></div>
+<small>Link asal</small><p id="asal"></p></div>
+<div class="kaki">© SIMPLELINK BY VAN</div></div></div></div>
+<p id="msg"></p>
+<script>
+const $=id=>document.getElementById(id);let tujuan='';
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+async function hash(p,salt){const e=new TextEncoder(),k=await crypto.subtle.importKey('raw',e.encode(p),'PBKDF2',false,['deriveBits']);
+return hex(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:e.encode(salt),iterations:150000},k,256))}
+const FOTO=['foto0.jpg', 'foto1.jpg', 'foto2.jpg', 'foto3.jpg', 'foto4.jpg', 'foto5.jpg', 'foto6.jpg', 'foto7.jpg', 'foto8.jpg', 'foto9.jpg'];let nama='',pilih=-1;const url=i=>'url("'+FOTO[i]+'")';
+FOTO.forEach((_,i)=>{const d=document.createElement('div');d.style.backgroundImage=url(i);d.onclick=()=>tandai(i);$('grid').appendChild(d)});
+function tandai(i){pilih=i;[...$('grid').children].forEach((e,n)=>e.className=n===i?'on':'');$('besar').style.backgroundImage=url(i);$('ket').textContent='Foto '+(i+1)+' • dipilih';$('ok').disabled=false}
+function edit(){$('app').hidden=true;$('pick').hidden=false}
+function simpan(){localStorage['f:'+nama]=pilih;$('ava').style.backgroundImage=url(pilih);$('mini').style.backgroundImage=url(pilih);$('pick').hidden=true;$('app').hidden=false;sapa()}
+let tunda;function sapa(){const j=new Date().getHours(),[w,i]=j>=4&&j<11?['pagi','☀️']:j>=11&&j<15?['siang','🌞']:j>=15&&j<18?['sore','🌇']:['malam','🌙'];
+$('sfoto').style.backgroundImage=url(pilih);$('sikon').textContent=i;$('swaktu').textContent='Selamat '+w+',';$('snama').textContent=nama+'!';
+$('sapa').hidden=false;clearTimeout(tunda);tunda=setTimeout(()=>$('sapa').hidden=true,3000)}
+function lanjut(u){nama=u;localStorage['sesi']=u;$('auth').hidden=true;$('msg').textContent='';$('hai').textContent=u;const f=localStorage['f:'+u];if(f===undefined)return edit();tandai(+f);simpan()}
+async function daftar(){const u=$('user').value.trim(),p=$('pass').value;
+if(!/^[a-z0-9._]{3,20}$/.test(u))return $('msg').textContent='Username belum sesuai aturan.';
+if(p.length<8)return $('msg').textContent='Password minimal 8 karakter.';
+if(p!==$('pass2').value)return $('msg').textContent='Ulangi password belum sama.';
+if(localStorage['u:'+u])return $('msg').textContent='Username sudah dipakai.';
+const s=hex(crypto.getRandomValues(new Uint8Array(16)));localStorage['u:'+u]=s+':'+await hash(p,s);lanjut(u)}
+async function masuk(){const u=$('user').value.trim(),d=localStorage['u:'+u];
+if(d){const[s,h]=d.split(':');if(await hash($('pass').value,s)===h)return lanjut(u)}
+$('msg').textContent='Username atau password salah.'}
+let reg=1;
+function mode(r){reg=r;$('judul').textContent=r?'Buat Akun':'Masuk';$('sub').textContent=r?'Pilih username, lalu klik kolom password':'Masukkan username dan password';
+$('aksiAuth').textContent=r?'Daftar':'Masuk';document.querySelectorAll('.d').forEach(e=>e.hidden=!r);$('td').className=r?'on':'';$('tm').className=r?'':'on';$('msg').textContent='';
+$('kaki').textContent=r?'Sudah punya akun? Pilih Masuk. Simpan passwordmu, tidak ada reset lewat email.':'Belum punya akun? Pilih Daftar.'}
+function lihat(){const t=$('pass').type==='password'?'text':'password';$('pass').type=$('pass2').type=t}
+function kuat(){const p=$('pass').value,n=[p.length>=8,p.length>=12,/[a-z]/.test(p)&&/[A-Z]/.test(p),/\d/.test(p)&&/\W/.test(p)].filter(Boolean).length;
+document.querySelectorAll('.bar i').forEach((e,i)=>e.style.background=i<n?'#3ddc84':'#444');$('kt').textContent=p?['Lemah','Lemah','Sedang','Kuat','Sangat kuat'][n]:'Belum diisi'}
+function acak(){const c='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789!@#$%&*';
+const p=[...crypto.getRandomValues(new Uint32Array(16))].map(x=>c[x%c.length]).join('');$('pass').value=$('pass2').value=p;$('gen').hidden=false;$('cp').textContent='Salin';kuat()}
+function buka(){let l=$('link').value.trim();if(!/^(https?:\/\/)?[^\s\/]+\.[a-z]{2,}(\/\S*)?$/i.test(l))return $('out').textContent='Itu bukan link. Contoh: https://s.id/abc';
+if(!/^https?:\/\//i.test(l))l='https://'+l;$('asal').textContent=l;$('go').disabled=true;
+const t=['Memeriksa link…','Menghubungi server…','Membaca tujuan akhir…'];t.forEach((x,i)=>setTimeout(()=>$('out').textContent=x,i*600));
+clearTimeout(wd);wd=setTimeout(()=>hasil({error:'Terlalu lama. Link ini kemungkinan memakai halaman iklan atau captcha. Coba buka di browser.'}),22000);setTimeout(()=>Android.resolve(l,$('jalur').value==='1'),1800)}
+let wd;
+function hasil(r){$('go').disabled=false;clearTimeout(wd);$('manual').hidden=!r.error;$('out').textContent=r.error||'';if(!r.url)return;tujuan=r.url;$('dest').textContent=r.url;$('salin').textContent='Salin';$('home').hidden=true;$('res').hidden=false}
+mode(1);
+if(localStorage['sesi'])lanjut(localStorage['sesi']);
+</script>
